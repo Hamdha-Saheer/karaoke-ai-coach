@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-community
+langchain-ollama
+streamlit
+pandas
+librosa
+soundfile
+matplotlib
+demucs
+imageio-ffmpeg
